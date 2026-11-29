@@ -105,7 +105,7 @@ hardware steps (card, print, encode) stay per-session.
 * Kiosk lockdown mode (fullscreen, app-blocking) is a deployment/platform
   concern outside the Flutter build.
 * `/admin` configuration (modes, branding, add-on catalog, hardware status)
-  is an RFW/admin-surface concern on the service side.
+  is an SDUI/admin-surface concern on the service side.
 * Kiosk-originated Bus events (checkin:started/completed, key:collected,
   error:raised) are emitted by the PMS/service side on those journeys; the
   app itself remains event-free.

@@ -142,7 +142,7 @@ events. See `services/pms/DESIGN.md` §4.
   the kiosk ship on the platform-channel build only?
 - Should walk-in stays complete on the kiosk (with deposits) once walk-in
   business rules are finalized in PMS?
-- Where does the kiosk `/admin` surface live (service RFW vs app), and what
+- Where does the kiosk `/admin` surface live (service SDUI vs app), and what
   is staff's real-time monitoring view?
 - Payment-terminals: direct-to-terminal or terminal-as-a-service, and who
   owns the PCI scope boundary?
